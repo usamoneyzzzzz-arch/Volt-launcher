@@ -10,11 +10,11 @@ use std::path::{Path, PathBuf};
 
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq, serde::Serialize, serde::Deserialize)]
 #[serde(rename_all = "lowercase")]
-pub enum Accent {
-    #[default]
+pub enum Accent { 
     Violet,
     Blue,
     Teal,
+    #[default]
     Green,
     Amber,
     Red,
@@ -48,7 +48,7 @@ impl Accent {
     pub fn parse(name: &str) -> Option<Self> {
         let name = name.trim().to_ascii_lowercase();
         let name = if name == "purple" || name == "default" {
-            "violet"
+            "green"
         } else {
             &name
         };
@@ -61,7 +61,7 @@ impl Accent {
             Self::Violet => None,
             Self::Blue => Some(212.),
             Self::Teal => Some(176.),
-            Self::Green => Some(140.),
+            Self::Green => Some(118.),
             Self::Amber => Some(36.),
             Self::Red => Some(356.),
             Self::Pink => Some(322.),
