@@ -4,7 +4,7 @@ android {
     namespace 'dev.horizon.android'
     compileSdk 35
     defaultConfig {
-        applicationId providers.gradleProperty('appId').getOrElse('ae.net.Voltlauncher')
+        applicationId providers.gradleProperty('appId').getOrElse('com.zenlauncher.app')
         // The rolling debug channel is a separate app: its own icon label, so
         // testers can keep it next to the stable launcher without confusion.
         manifestPlaceholders = [appLabel: providers.gradleProperty('appId').getOrElse('ae.net.Voltlauncher') == 'ae.net.Voltlauncher.debug' ? 'Volt Debug' : 'Volt Launcher']
