@@ -581,8 +581,7 @@ jobs:
             target: armv7-linux-androideabi
           - abi: x86_64
             target: x86_64-linux-android
-          - abi: x86
-            target: i686-linux-android
+          
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
