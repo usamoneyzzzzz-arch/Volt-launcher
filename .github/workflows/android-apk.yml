@@ -600,7 +600,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/registry"
-          curl --retry 3 -fsSL "https://codeload.github.com/horizon-rust/horizon-mods/tar.gz/$REGISTRY_REV" | tar -xz -C "$RUNNER_TEMP/registry" --strip-components=1
+          #curl --retry 3 -fsSL "https://codeload.github.com/horizon-rust/horizon-mods/tar.gz/$REGISTRY_REV" | tar -xz -C "$RUNNER_TEMP/registry" --strip-components=1
       - name: Pack vendored bundles and install their entries
         shell: bash
         run: |
